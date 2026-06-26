@@ -14,11 +14,11 @@ export const site = {
     "Writer",
     "Photographer",
   ],
-  email: "hello@navindustories.com", // placeholder — replace with your real email
+  email: "navinduamerasinghe@gmail.com", // placeholder — replace with your real email
   socials: {
     instagram: "https://instagram.com/your-handle",
-    linkedin: "https://linkedin.com/in/your-handle",
-    github: "https://github.com/your-handle",
+    linkedin: "https://www.linkedin.com/in/navindu-amerasinghe/",
+    github: "https://github.com/NavinduAmerasinghe",
     youtube: "https://youtube.com/@your-handle",
   },
   nav: [

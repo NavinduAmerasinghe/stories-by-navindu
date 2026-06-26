@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Code2, FlaskConical, GraduationCap, Camera, PenLine, Globe } from "lucide-react";
+import { ArrowRight, Code2, FlaskConical, GraduationCap, Camera, PenLine, Globe, Database } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
 import { Container } from "@/components/Container";
 import { Reveal } from "@/components/Reveal";
@@ -14,22 +14,55 @@ export const metadata: Metadata = {
 };
 
 const roles = [
-  { icon: Code2, title: "Software Engineer", text: "Building web and cloud applications — I like writing code that's clean, purposeful, and actually solves something." },
-  { icon: FlaskConical, title: "Research Assistant", text: "Working on applied machine learning and data engineering research at Tampere University." },
-  { icon: GraduationCap, title: "Master's Student", text: "Studying at Tampere University in Finland — a long way from where I grew up, and exactly where I want to be." },
-  { icon: Camera, title: "Photographer", text: "From Sri Lankan golden hours to Finnish blue winters, I try to photograph the moments that are easy to miss." },
-  { icon: PenLine, title: "Writer", text: "Turning real experiences into essays — about international student life, technology, travel, and what it means to be in between." },
-  { icon: Globe, title: "Visual Storyteller", text: "Putting together photos, words, and sometimes video to document a journey worth sharing." },
+  {
+    icon: Code2,
+    title: "Software Engineer",
+    text: "Designing and building modern web applications, backend systems, and cloud-native solutions that solve real-world problems.",
+  },
+
+  {
+    icon: FlaskConical,
+    title: "Research Assistant",
+    text: "Conducting research in AI, MLOps, and data engineering at Tampere University, focusing on intelligent systems and real-world applications.",
+  },
+
+  {
+    icon: GraduationCap,
+    title: "Master's Student",
+    text: "Pursuing a Master's in Software, Web and Cloud at Tampere University while continuously exploring emerging technologies and research.",
+  },
+
+  {
+    icon: Camera,
+    title: "Photographer",
+    text: "Capturing landscapes, travel, and everyday moments across Sri Lanka and Finland through my lens.",
+  },
+
+  {
+    icon: Globe,
+    title: "Content Creator",
+    text: "Sharing experiences through photography, travel stories, and technology-focused content that inspires learning and exploration.",
+  },
+
+  {
+    icon: Database,
+    title: "AI & MLOps Enthusiast",
+    text: "Passionate about machine learning, cloud infrastructure, automation, and building scalable AI systems from research to production.",
+  },
 ];
+
 
 export default function AboutPage() {
   return (
     <>
-      <PageHeader
-        eyebrow="06°N → 61°N · About"
-        title="Engineer, student, photographer — and someone still figuring it out."
-        intro="I moved from Sri Lanka to Finland to study. This site is my attempt to document what that journey looks like from the inside."
-      />
+   
+<PageHeader
+  eyebrow="06°N → 61°N · About"
+  title="Engineer, student, photographer building a life between Sri Lanka and Finland."
+  intro="I moved from Sri Lanka to Finland to pursue my Master's in Software, Web and Cloud at Tampere University. This site documents that journey through technology, research, photography, and student life."
+/>
+
+
 
       <section className="pb-8">
         <Container>
@@ -43,17 +76,21 @@ export default function AboutPage() {
                 papers, and wondering how I got here from a small island 9,000
                 kilometres south.
               </p>
-              <p>
-                This site started as a portfolio, but it's become something closer to a
-                journal. I use it to write about student life, share travel photos,
-                document personal projects, and work out ideas I can't fit into a slide
-                deck. It's still growing — and that's kind of the point.
-              </p>
+       
+<p>
+  This site started as a portfolio, but it has slowly become something more
+  personal. I use it to share my journey as an international student, document
+  research and software projects, publish travel photos, and reflect on life
+  between Sri Lanka and Finland. It is still growing and that is exactly the
+  point.
+</p>
+
+
               <h2>The journey that shapes everything</h2>
               <p>
                 Growing up in Sri Lanka gives you a very specific relationship with
-                colour, heat, noise, and community. Moving to Finland — where winters
-                are long and quiet and the sky turns extraordinary shades of blue —
+                colour, heat, noise, and community. Moving to Finland where winters
+                are long and quiet and the sky turns extraordinary shades of blue
                 rewires the way you see ordinary things. I photograph both worlds
                 because I'm genuinely in between them, and that tension is interesting
                 to me.
@@ -64,18 +101,18 @@ export default function AboutPage() {
                 outside of work I'm just as likely to be editing photos, writing a
                 travel piece, or trying to capture what a place feels like before the
                 feeling fades. The technical and the creative aren't as separate as
-                they look — both are about deciding what matters and cutting everything
+                they look both are about deciding what matters and cutting everything
                 else.
               </p>
               <h2>Why I built this</h2>
               <p>
-                I wanted a space that was genuinely mine — not just a LinkedIn profile or
+                I wanted a space that was genuinely mine not just a LinkedIn profile or
                 a GitHub repo, but something that showed the whole picture. I share
                 stories about research and engineering, but also about navigating a new
                 country, adjusting to student life in the global north, and finding good
                 light in unfamiliar places. If you're reading this as part of evaluating
                 my Student Ambassador or Content Crew application, I hope this gives you
-                a sense of who I actually am — not just what I've done.
+                a sense of who I actually am not just what I've done.
               </p>
               <p>
                 I'm interested in videography and video editing too, and I plan to add
@@ -87,7 +124,7 @@ export default function AboutPage() {
             <Reveal delay={0.15} className="lg:sticky lg:top-24">
               <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-black/5 dark:border-white/10">
                 <Image
-                  src="https://picsum.photos/seed/navindu-portrait/800/1000"
+                  src="/navindu-portrait.jpg"
                   alt="Navindu Amerasinghe"
                   fill
                   sizes="(max-width: 1024px) 100vw, 33vw"
@@ -103,9 +140,6 @@ export default function AboutPage() {
                   </p>
                 </div>
               </div>
-              <p className="mt-3 text-center font-mono text-[11px] text-ink-700/40 dark:text-paper-100/30">
-                Replace with your own portrait in /public
-              </p>
             </Reveal>
           </div>
         </Container>

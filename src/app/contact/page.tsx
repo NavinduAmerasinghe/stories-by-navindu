@@ -16,9 +16,9 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   const links = [
     { icon: Mail, label: "Email", value: site.email, href: `mailto:${site.email}` },
-    { icon: Instagram, label: "Instagram", value: "@your-handle", href: site.socials.instagram },
-    { icon: Linkedin, label: "LinkedIn", value: "in/your-handle", href: site.socials.linkedin },
-    { icon: Github, label: "GitHub", value: "github.com/your-handle", href: site.socials.github },
+    // { icon: Instagram, label: "Instagram", value: "@your-handle", href: site.socials.instagram },
+    { icon: Linkedin, label: "LinkedIn", value: "in/navindu-amerasinghe", href: site.socials.linkedin },
+    { icon: Github, label: "GitHub", value: "github.com/navindu-amerasinghe", href: site.socials.github },
   ];
 
   return (
@@ -37,13 +37,6 @@ export default function ContactPage() {
               <h2 className="mt-4 font-display text-2xl font-medium tracking-tight text-ink-900 dark:text-paper-50">
                 Find me here
               </h2>
-              <p className="mt-3 max-w-sm text-sm leading-relaxed text-ink-700/70 dark:text-paper-100/60">
-                Replace these placeholders with your real handles in{" "}
-                <code className="font-mono text-xs text-amber-deep dark:text-amber-soft">
-                  src/data/site.ts
-                </code>
-                . Until then, every link is wired and ready.
-              </p>
 
               <div className="mt-7 space-y-3">
                 {links.map((l) => (

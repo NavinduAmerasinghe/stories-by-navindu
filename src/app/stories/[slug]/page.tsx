@@ -48,7 +48,7 @@ export default function StoryPage({ params }: { params: { slug: string } }) {
       {/* Cinematic cover */}
       <header className="relative h-[60vh] min-h-[420px] w-full overflow-hidden">
         <Image
-          src={story.cover}
+          src={story.coverBg ?? story.cover}
           alt={story.title}
           fill
           priority
